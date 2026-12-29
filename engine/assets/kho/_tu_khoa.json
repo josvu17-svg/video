@@ -3608,5 +3608,13 @@
    "điện thoại cũ"
   ],
   "may_ve": 1
+ },
+ "ve_may_tinh_quat_giay": {
+  "ten": "máy tính và quạt giấy",
+  "tu_khoa": [
+   "máy tính",
+   "quạt giấy"
+  ],
+  "may_ve": 1
  }
 }
